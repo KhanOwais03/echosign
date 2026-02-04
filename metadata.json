@@ -1,0 +1,9 @@
+
+{
+  "name": "Echo-Sign",
+  "description": "A high-performance ASL (American Sign Language) to speech translator using Gemini's multimodal capabilities to interpret video snippets and output natural speech.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
